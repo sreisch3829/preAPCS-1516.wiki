@@ -1,0 +1,2 @@
+Journal:
+What algorithmic art might you make? I might make spiral art or circle art, something circling over and over again. I might make something that just looks interesting even if I can't quite understand it myself. I might make it with several colors repeated over and over. If I could manage it I would make it like clockwork.
